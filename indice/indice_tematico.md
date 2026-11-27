@@ -331,6 +331,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - ADR-027: decisiones/027_resiliencia_archivos_truncados_y_desacople_timestamp_binary_to_mseed.md (binary_to_mseed, desacople_timestamp, archivos_truncados, corrupcion_trama, apagones, resiliencia, obspy, numpy) — Resiliencia ante cortes abruptos de energía en digitalizadores, autonomía de fecha/hora en memoria, aislamiento de colas truncadas y protección de directorios institucionales en binary_to_mseed.
 - ADR-028: decisiones/028_unificacion_orquestacion_docker_compose_y_modularizacion_servicios.md (docker-compose, orquestacion, modularizacion, node-red, telegraf, influxdb, mqtt) — Unificación del microservicio Node-RED en el Docker Compose maestro, modularización simétrica de carpetas de configuración (Telegraf, InfluxDB, Node-RED) y aislamiento anti-colisión MQTT.
 - ADR-029: decisiones/029_desacoplamiento_runtime_y_pipeline_empaquetado_zip_fotos_coordinometros.md (concentrador, coordinometro, desacoplamiento-runtime, zip, rsync, adhoc, windows11, almacenamiento) — Desacoplamiento de runtime y pipeline de empaquetado ZIP mensual para auscultación óptica de presas.
+- ADR-030: decisiones/030_despliegue_centralizado_y_dependencias_offline_nodos_aislados.md (deploy, dependencias, offline, rsync, ssh, wheelhouse, concentrador, arquitectura) — Despliegue centralizado por empuje (rsync/SSH) desde un concentrador maestro con estrategia híbrida de dependencias offline (imagen maestra SO + wheelhouse Python puro en Git).
 
 
 ---

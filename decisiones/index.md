@@ -32,4 +32,5 @@ Cada ADR documenta una decisión técnica importante: el contexto que la motivó
 - [ADR-027: Resiliencia ante Archivos Truncados por Corte de Energía y Desacople Autónomo de Timestamp en binary_to_mseed](027_resiliencia_archivos_truncados_y_desacople_timestamp_binary_to_mseed.md) (Aceptado, 2026-10-27)
 - [ADR-028: Unificación de Orquestación Docker Compose y Modularización de Servicios](028_unificacion_orquestacion_docker_compose_y_modularizacion_servicios.md) (Aceptado, 2026-11-10)
 - [ADR-029: Desacoplamiento de Runtime y Pipeline de Empaquetado ZIP Mensual para Auscultación Óptica de Presas](029_desacoplamiento_runtime_y_pipeline_empaquetado_zip_fotos_coordinometros.md) (Aceptado, 2026-11-19)
+- [ADR-030: Despliegue Centralizado por Empuje y Gestión de Dependencias Offline para Nodos Aislados Detrás de un Concentrador](030_despliegue_centralizado_y_dependencias_offline_nodos_aislados.md) (Aceptado, 2026-11-27)
 
