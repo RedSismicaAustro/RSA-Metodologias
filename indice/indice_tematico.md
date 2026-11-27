@@ -1,6 +1,6 @@
 ---
 tipo: indice_maestro
-actualizado: 2026-11-19
+actualizado: 2026-11-27
 version: 2.0
 published: false
 ---
@@ -88,7 +88,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **concentrador**:
   - @Milton: 2026/11/2026-11-11_arquitectura_distribuida_y_blueprints_concentrador.md, 2026/11/2026-11-16_red_adhoc_nl80211_coordinometros.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
 - **coordinometro**:
-  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
+  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
 - **edge-device**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md
 - **entornos-virtuales**:
@@ -137,9 +137,9 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **dashboards**:
   - @Milton: 2026/02/2026-02-13_grafana_dashboard_persistence.md, 2026/05/2026-05-15_estabilizacion_nodered_dashboard.md
 - **dependencias**:
-  - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/02/2026-02-24_planeacion_migracion_entornos_virtuales.md, 2026/07/2026-07-10_depuracion_gpd_logs.md
+  - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/02/2026-02-24_planeacion_migracion_entornos_virtuales.md, 2026/07/2026-07-10_depuracion_gpd_logs.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
 - **deploy**:
-  - @Milton: 2026/04/2026-04-27_correccion_deploy_acelerografo.md, 2026/09/2026-09-01_automatizacion_despliegue_acelerografo.md, 2026/09/2026-09-21_despliegue_release_v452_canary.md
+  - @Milton: 2026/04/2026-04-27_correccion_deploy_acelerografo.md, 2026/09/2026-09-01_automatizacion_despliegue_acelerografo.md, 2026/09/2026-09-21_despliegue_release_v452_canary.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
 - **diagnostico**:
   - @Milton: 2026/06/2026-06-11_diagnostico_registro_continuo.md, 2026/09/2026-09-01_diagnostico_adquisicion_cha01.md, 2026/09/2026-09-10_modelo_alertas_visualizacion_grafana.md, 2026/09/2026-09-15_self_healing_stream_processor_y_validacion_drive.md, 2026/09/2026-09-15_task_script_diagnostico_automatizado_telemetria.md, 2026/09/2026-09-17_optimizacion_registro_drive_y_diagnostico.md, 2026/09/2026-09-21_despliegue_release_v452_canary.md, 2026/09/2026-09-23_diagnostico_red_drive_y_livelock_memoria.md, 2026/10/2026-10-01_evacuacion_drive_y_diagnostico_dns_cha02.md
 - **csv**:
@@ -285,7 +285,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **ultrasonico**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md
 - **venv**:
-  - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/02/2026-02-23_conectividad_remota_estaciones.md, 2026/02/2026-02-24_planeacion_migracion_entornos_virtuales.md
+  - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/02/2026-02-23_conectividad_remota_estaciones.md, 2026/02/2026-02-24_planeacion_migracion_entornos_virtuales.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
 - **vpn**:
   - @Milton: 2026/02/2026-02-23_conectividad_remota_estaciones.md, 2026/04/2026-04-23_configuracion_tailscale_estaciones.md
 - **vscode**:
