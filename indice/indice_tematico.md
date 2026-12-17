@@ -88,7 +88,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **concentrador**:
   - @Milton: 2026/11/2026-11-11_arquitectura_distribuida_y_blueprints_concentrador.md, 2026/11/2026-11-16_red_adhoc_nl80211_coordinometros.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
 - **coordinometro**:
-  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
+  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
 - **edge-device**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md
 - **entornos-virtuales**:
@@ -107,7 +107,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **alertas**:
   - @Milton: 2026/09/2026-09-10_modelo_alertas_visualizacion_grafana.md, 2026/09/2026-09-14_implementacion_alertas_visualizacion_grafana.md
 - **almacenamiento**:
-  - @Milton: 2026/09/2026-09-17_gobernanza_eventos_extraidos_y_store_and_forward.md, 2026/10/2026-10-19_robustecimiento_cerrojos_y_control_espacio_disco.md, 2026/10/2026-10-21_empaquetado_diario_contingencia_sftp_y_diagnostico_gaps.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
+  - @Milton: 2026/09/2026-09-17_gobernanza_eventos_extraidos_y_store_and_forward.md, 2026/10/2026-10-19_robustecimiento_cerrojos_y_control_espacio_disco.md, 2026/10/2026-10-21_empaquetado_diario_contingencia_sftp_y_diagnostico_gaps.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
 - **arquitectura**:
   - @Milton: 2026/05/2026-05-15_comandos_broadcast_mqtt.md, 2026/11/2026-11-11_arquitectura_distribuida_y_blueprints_concentrador.md
 - **automatizacion**:
@@ -165,7 +165,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **eagle**:
   - @Milton: 2026/07/2026-07-15_planificacion_pasantias.md
 - **empaquetado**:
-  - @Milton: 2026/10/2026-10-21_empaquetado_diario_contingencia_sftp_y_diagnostico_gaps.md
+  - @Milton: 2026/10/2026-10-21_empaquetado_diario_contingencia_sftp_y_diagnostico_gaps.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
 - **esp32**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/09/2026-09-28_planificacion_pasantias_multiplexor_daq.md
 - **exportacion**:
@@ -219,7 +219,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **micropython**:
   - @Milton: 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md
 - **micromamba**:
-  - @Milton: 2026/05/2026-05-26_micromamba_w11.md
+  - @Milton: 2026/05/2026-05-26_micromamba_w11.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
 - **migracion**:
   - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/09/2026-09-08_migracion_estaciones_influxdb_grafana.md, 2026/11/2026-11-06_migracion_servicios_rsa_monitor_sismico.md, 2026/11/2026-11-10_unificacion_docker_compose_modularizacion_y_release_v110.md
 - **mqtt**:
@@ -299,7 +299,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **wifi**:
   - @Milton: 2026/06/2026-06-04_wifi_ap_seguro.md
 - **windows**:
-  - @Milton: 2026/05/2026-05-26_micromamba_w11.md, 2026/06/2026-06-22_migracion_gui_analisis.md
+  - @Milton: 2026/05/2026-05-26_micromamba_w11.md, 2026/06/2026-06-22_migracion_gui_analisis.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
 - **zona-horaria**:
   - @Milton: 2026/07/2026-07-22_zona_horaria_nodered.md
 
