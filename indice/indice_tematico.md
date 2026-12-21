@@ -1,6 +1,6 @@
 ---
 tipo: indice_maestro
-actualizado: 2026-12-17
+actualizado: 2026-12-21
 version: 2.0
 published: false
 ---
@@ -54,6 +54,12 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
   - `main.py`: Lanzador interactivo basado en menús que valida el entorno y ejecuta scripts de análisis de forma aislada. → [RSA-Analisis-Datos/docs/context/main_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/main_context.md)
   - `mseed_event_extractor.py`: Interfaz gráfica interactiva para seleccionar, previsualizar y exportar eventos sísmicos en formato miniSEED. → [RSA-Analisis-Datos/docs/context/mseed_event_extractor_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/mseed_event_extractor_context.md)
   - `mseed_event_inspector.py`: Interfaz gráfica para la visualización de formas de onda e inspección detallada de metadatos de archivos miniSEED. → [RSA-Analisis-Datos/docs/context/mseed_event_inspector_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/mseed_event_inspector_context.md)
+  - `detector_cable_1d.py`: Motor 1D determinista y subpíxel por mini-franjas y RANSAC acotado para detectar bordes y centro del cable de coordinómetros (inmune a bandas PWM, óxido, reflejos especulares y uniborde). → [RSA-Analisis-Datos/docs/context/detector_cable_1d_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/detector_cable_1d_context.md)
+  - `diagnostico_visual.py`: Generador compartido de paneles visuales de diagnóstico (600×460 px) con filas iluminadas, inliers/outliers y perfil 1D. → [RSA-Analisis-Datos/docs/context/diagnostico_visual_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/diagnostico_visual_context.md)
+  - `analizar_series_coordinometros.py`: Analizador por lotes paralelo e incremental (.jpg y .zip) con calibración de ancho W0 por tramo, alerta/rescate de ancho, proyección uniborde en mm y fusión de fotos preprocesadas. → [RSA-Analisis-Datos/docs/context/analizar_series_coordinometros_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/analizar_series_coordinometros_context.md)
+  - `limpiar_tmp_diagnostico.py`: Utilidad segura con dry-run para limpiar paneles de diagnóstico y carpetas tmp/ vacías protegiendo originales. → [RSA-Analisis-Datos/docs/context/limpiar_tmp_diagnostico_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/limpiar_tmp_diagnostico_context.md)
+  - `visualizar_series_coordinometros.py`: Generador de tablero HTML interactivo 100 % offline (Plotly WebGL) con gráficas sincronizadas de desplazamiento en mm y ancho óptico en px. → [RSA-Analisis-Datos/docs/context/visualizar_series_coordinometros_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/visualizar_series_coordinometros_context.md)
+  - `preprocesar_imagenes.py`: Herramienta de preprocesamiento de fotos oscuras/opacas (estiramiento, log, gamma, CLAHE, auto) con comparativa 2×3, entropía de Shannon y evaluación 1D. → [RSA-Analisis-Datos/docs/context/preprocesar_imagenes_context.md](https://github.com/RedSismicaAustro/RSA-Analisis-Datos/blob/main/docs/context/preprocesar_imagenes_context.md)
 - **tig**:
   - `docker-compose-tig-mqtt`: Stack TIG con MQTT (Telegraf/InfluxDB/Grafana/Correlator/Event-Analyzer/DB-Sync) con perfiles multi-servidor → [RSA-Intern-TIG-MQTT/docs/context/docker-compose-tig-mqtt_context.md](https://github.com/RedSismicaAustro/RSA-Intern-TIG-MQTT/blob/main/docs/context/docker-compose-tig-mqtt_context.md)
   - `docker-compose-nodered`: Stack Node-RED con extracción manual y registro automático de metadatos en InfluxDB → [RSA-Intern-TIG-MQTT/docs/context/docker-compose-nodered_context.md](https://github.com/RedSismicaAustro/RSA-Intern-TIG-MQTT/blob/main/docs/context/docker-compose-nodered_context.md)
@@ -88,7 +94,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **concentrador**:
   - @Milton: 2026/11/2026-11-11_arquitectura_distribuida_y_blueprints_concentrador.md, 2026/11/2026-11-16_red_adhoc_nl80211_coordinometros.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
 - **coordinometro**:
-  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
+  - @Milton: 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md, 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **edge-device**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md
 - **entornos-virtuales**:
@@ -236,6 +242,8 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
   - @Milton: 2026/09/2026-09-03_sincronizacion_ntp_systemd.md
 - **obspy**:
   - @Milton: 2026/07/2026-07-24_event_analyzer_fase1_streamlit.md
+- **opencv**:
+  - @Milton: 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **os**:
   - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md
 - **pasantias**:
@@ -245,7 +253,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **plantillas**:
   - @Milton: 2026/06/2026-06-03_unificacion_configuracion.md
 - **plotly**:
-  - @Milton: 2026/07/2026-07-24_event_analyzer_fase1_streamlit.md, 2026/08/2026-08-06_seleccion_calendario_downsampling_event_analyzer.md
+  - @Milton: 2026/07/2026-07-24_event_analyzer_fase1_streamlit.md, 2026/08/2026-08-06_seleccion_calendario_downsampling_event_analyzer.md, 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **redes**:
   - @Milton: 2026/04/2026-04-23_configuracion_tailscale_estaciones.md, 2026/04/2026-04-24_reversion_debouncing_mqtt_coordinator.md, 2026/11/2026-11-11_arquitectura_distribuida_y_blueprints_concentrador.md, 2026/11/2026-11-16_red_adhoc_nl80211_coordinometros.md, 2026/11/2026-11-19_entorno_laboratorio_desacoplamiento_runtime_adhoc.md
 - **rclone**:
@@ -260,6 +268,8 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
   - @Milton: 2026/06/2026-06-04_wifi_ap_seguro.md
 - **sensor**:
   - @Milton: 2026/04/2026-04-23_migracion_sensor_ultrasonico.md, 2026/07/2026-07-28_planificacion_pasantia_sensor_ultrasonico.md, 2026/09/2026-09-14_telemetria_sensor_drive_parada_seguridad.md
+- **series-temporales**:
+  - @Milton: 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **shell**:
   - @Milton: 2026/05/2026-05-26_micromamba_w11.md
 - **shm**:
@@ -290,6 +300,8 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
   - @Milton: 2026/02/2026-02-11_migracion_trixie_bullseye.md, 2026/02/2026-02-23_conectividad_remota_estaciones.md, 2026/02/2026-02-24_planeacion_migracion_entornos_virtuales.md, 2026/11/2026-11-26_despliegue_centralizado_coordinometros_offline.md
 - **vpn**:
   - @Milton: 2026/02/2026-02-23_conectividad_remota_estaciones.md, 2026/04/2026-04-23_configuracion_tailscale_estaciones.md
+- **vision-artificial**:
+  - @Milton: 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **vscode**:
   - @Milton: 2026/05/2026-05-26_micromamba_w11.md
 - **web**:
@@ -299,7 +311,7 @@ Para resolver rutas, consulta `catalogo_contribuidores.md`.
 - **wifi**:
   - @Milton: 2026/06/2026-06-04_wifi_ap_seguro.md
 - **windows**:
-  - @Milton: 2026/05/2026-05-26_micromamba_w11.md, 2026/06/2026-06-22_migracion_gui_analisis.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md
+  - @Milton: 2026/05/2026-05-26_micromamba_w11.md, 2026/06/2026-06-22_migracion_gui_analisis.md, 2026/12/2026-12-11_herramientas_fotos_coordinometros_w11.md, 2026/12/2026-12-17_detector_1d_y_series_coordinometros.md
 - **zona-horaria**:
   - @Milton: 2026/07/2026-07-22_zona_horaria_nodered.md
 
